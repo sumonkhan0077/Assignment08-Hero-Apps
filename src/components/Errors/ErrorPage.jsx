@@ -1,9 +1,17 @@
 import React from 'react';
+import { Link } from 'react-router';
 
 const ErrorPage = () => {
+   
     return (
-        <div>
-            <h3>sala vul korchis</h3>
+       <div className='max-w-[1280px] mx-auto'>
+           <div className='text-center flex flex-col items-center'>
+            <img src="../../../src/assets/error-404.png" alt="" />
+            <h1 className='font-bold text-3xl pt-4'>Oops, page not found!</h1>
+            <p className='text-gray-500 pt-4'>The page you are looking for is not available.</p>
+            <Link className='mt-4 btn bg-linear-to-br from-[#6918da] to-[#9F62F2]' to='/'>Go Back! </Link>
+           </div>
+           
         </div>
     );
 };

@@ -1,2 +1,6 @@
 @import "tailwindcss";
 @plugin "daisyui";
+.active {
+    color: #9657f0;
+    text-decoration: underline;
+}

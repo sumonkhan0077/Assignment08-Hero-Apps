@@ -1,506 +1,506 @@
 [
-  {
-    "image": "https://images.unsplash.com/photo-1523473827532-efa2b8be66c9",
-    "title": "Facebook",
-    "companyName": "Meta",
-    "id": 1,
-    "description": "Facebook is a social networking platform that connects people globally. Users can share posts, photos, and videos, comment on friends’ activities, create events, join groups, and follow pages of interest. It offers features like live streaming, marketplace for buying and selling, stories, and robust privacy settings. Businesses use Facebook for promotions, ads, and community engagement. The platform uses AI to personalize content feeds, suggest connections, and improve user experience. It is one of the most widely used apps for social interaction, communication, and digital networking.",
-    "size": 90,
-    "reviews": 3245,
-    "ratingAvg": 4.8,
-    "downloads": 1500000,
-    "ratings": [
-      { "name": "1 star", "count": 60 },
-      { "name": "2 star", "count": 110 },
-      { "name": "3 star", "count": 300 },
-      { "name": "4 star", "count": 800 },
-      { "name": "5 star", "count": 1975 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9",
-    "title": "Instagram",
-    "companyName": "Meta",
-    "id": 2,
-    "description": "Instagram is a photo and video sharing social network where users post stories, reels, and posts to connect with friends, celebrities, and brands. It offers AI-driven content discovery, interactive features such as polls, Q&A, live streaming, and editing tools for photos and videos. Users can shop directly, save posts, comment, and follow trends. Instagram also supports influencer collaborations, creative expression, and community engagement. Its algorithm personalizes feeds and provides suggestions to increase user engagement and discoverability, making it one of the most popular apps worldwide for sharing visual content.",
-    "size": 50,
-    "reviews": 4200,
-    "ratingAvg": 4.7,
-    "downloads": 1800000,
-    "ratings": [
-      { "name": "1 star", "count": 45 },
-      { "name": "2 star", "count": 95 },
-      { "name": "3 star", "count": 300 },
-      { "name": "4 star", "count": 1200 },
-      { "name": "5 star", "count": 2360 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1526378720281-5f12df62c4a5",
-    "title": "PicsArt",
-    "companyName": "PicsArt",
-    "id": 3,
-    "description": "PicsArt is a creative photo and video editing app that allows users to make professional-looking edits easily. It offers AI-powered effects, filters, collage maker, drawing tools, background removal, stickers, text overlays, and templates. Users can share creations, participate in challenges, and explore a global community of artists. Cloud syncing allows seamless editing across devices. PicsArt is widely used by social media influencers, students, and hobbyists to enhance photos, design marketing visuals, and express creativity in engaging ways, making it a versatile and popular creative tool.",
-    "size": 35,
-    "reviews": 1980,
-    "ratingAvg": 4.5,
-    "downloads": 750000,
-    "ratings": [
-      { "name": "1 star", "count": 30 },
-      { "name": "2 star", "count": 80 },
-      { "name": "3 star", "count": 300 },
-      { "name": "4 star", "count": 700 },
-      { "name": "5 star", "count": 870 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1517430816045-df4b7de01c7d",
-    "title": "Snapchat",
-    "companyName": "Snap Inc.",
-    "id": 4,
-    "description": "Snapchat is a multimedia messaging app where users can send photos, videos, and texts that disappear after being viewed. It offers AR filters, lenses, Bitmoji avatars, and creative tools for interactive storytelling. Snapchat features Stories, Discover for news and entertainment, and Snap Map to locate friends. Users can chat, share content, and participate in live challenges. The app focuses on privacy and ephemeral communication while also integrating gaming, music, and third-party apps. Snapchat is popular among young audiences for its fun, creative, and real-time social interactions.",
-    "size": 60,
-    "reviews": 2890,
-    "ratingAvg": 4.6,
-    "downloads": 920000,
-    "ratings": [
-      { "name": "1 star", "count": 40 },
-      { "name": "2 star", "count": 90 },
-      { "name": "3 star", "count": 220 },
-      { "name": "4 star", "count": 600 },
-      { "name": "5 star", "count": 1940 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1526378720301-e83e1e47ff19",
-    "title": "Twitter",
-    "companyName": "X Corp.",
-    "id": 5,
-    "description": "Twitter is a social media platform for microblogging and real-time news updates. Users can post tweets, share images, videos, and links, follow accounts of interest, engage through likes, retweets, and comments. It also supports trending topics, hashtags, spaces for live audio conversations, and personalized content feeds. Businesses and influencers use Twitter for promotions, customer engagement, and announcements. With advanced AI moderation, notifications, and analytics, Twitter allows instant interaction, idea sharing, and global communication, making it a critical tool for news, marketing, and public discourse.",
-    "size": 50,
-    "reviews": 2300,
-    "ratingAvg": 4.4,
-    "downloads": 610000,
-    "ratings": [
-      { "name": "1 star", "count": 30 },
-      { "name": "2 star", "count": 70 },
-      { "name": "3 star", "count": 300 },
-      { "name": "4 star", "count": 700 },
-      { "name": "5 star", "count": 1200 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
-    "title": "WhatsApp",
-    "companyName": "Meta",
-    "id": 6,
-    "description": "WhatsApp is a widely used messaging application that allows users to send text messages, voice messages, images, videos, and documents securely. It supports group chats, voice and video calls, and end-to-end encryption to ensure privacy. WhatsApp Business offers tools for small enterprises to connect with customers efficiently. Users can share status updates, location, and make international calls without extra charges. It also integrates with other Meta apps and supports cloud backup for messages and media, making it an essential communication tool globally.",
-    "size": 50,
-    "reviews": 4200,
-    "ratingAvg": 4.7,
-    "downloads": 1800000,
-    "ratings": [
-      { "name": "1 star", "count": 45 },
-      { "name": "2 star", "count": 95 },
-      { "name": "3 star", "count": 300 },
-      { "name": "4 star", "count": 1200 },
-      { "name": "5 star", "count": 2360 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
-    "title": "TikTok",
-    "companyName": "ByteDance",
-    "id": 7,
-    "description": "TikTok is a short-video platform that allows users to create, share, and explore content ranging from comedy, music, dance, education, and more. It uses AI algorithms to recommend videos tailored to individual interests, providing a highly personalized feed. Users can collaborate, duet, and use effects, filters, and music clips. TikTok also hosts live streaming, challenges, and educational content. Businesses and creators leverage the platform for marketing, engagement, and audience growth. With global reach and creative tools, TikTok has become one of the leading social media platforms worldwide.",
-    "size": 55,
-    "reviews": 3600,
-    "ratingAvg": 4.6,
-    "downloads": 2000000,
-    "ratings": [
-      { "name": "1 star", "count": 50 },
-      { "name": "2 star", "count": 100 },
-      { "name": "3 star", "count": 300 },
-      { "name": "4 star", "count": 800 },
-      { "name": "5 star", "count": 2350 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688",
-    "title": "Spotify",
-    "companyName": "Spotify AB",
-    "id": 8,
-    "description": "Spotify is a music streaming service that provides users with access to millions of songs, albums, and podcasts. It offers personalized playlists, daily mixes, AI-driven recommendations, offline downloads, and social sharing features. Users can create playlists, follow artists, and explore new music across genres. Spotify also offers podcasts, audiobooks, and live sessions, making it an all-in-one audio platform. Its freemium and premium models allow for uninterrupted listening and enhanced features. Spotify is widely used globally for music discovery, entertainment, and personal playlists, offering a seamless audio experience.",
-    "size": 65,
-    "reviews": 4200,
-    "ratingAvg": 4.7,
-    "downloads": 1600000,
-    "ratings": [
-      { "name": "1 star", "count": 40 },
-      { "name": "2 star", "count": 80 },
-      { "name": "3 star", "count": 300 },
-      { "name": "4 star", "count": 1000 },
-      { "name": "5 star", "count": 2080 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1603791440384-56cd371ee9a7",
-    "title": "YouTube",
-    "companyName": "Google LLC",
-    "id": 9,
-    "description": "YouTube is the world’s largest video-sharing platform where users can upload, watch, comment on, and share videos. It supports content creators through monetization programs and offers tools like live streaming, Shorts, playlists, and community posts. YouTube’s recommendation system is powered by advanced AI, providing personalized video suggestions. Users can subscribe to channels, download videos for offline viewing, and enjoy premium ad-free experiences. It is a key platform for entertainment, education, news, and digital marketing globally.",
-    "size": 120,
-    "reviews": 5500,
-    "ratingAvg": 4.8,
-    "downloads": 3000000,
-    "ratings": [
-      { "name": "1 star", "count": 80 },
-      { "name": "2 star", "count": 120 },
-      { "name": "3 star", "count": 400 },
-      { "name": "4 star", "count": 1000 },
-      { "name": "5 star", "count": 3900 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1590608897129-79da98d15990",
-    "title": "Netflix",
-    "companyName": "Netflix Inc.",
-    "id": 10,
-    "description": "Netflix is a leading video streaming platform offering movies, TV shows, documentaries, and original content. It provides personalized recommendations based on viewing history and supports multiple profiles per account. Users can download content for offline viewing and stream in HD or 4K. Netflix Originals such as Stranger Things and The Crown have gained global popularity. With AI-driven suggestions and parental control features, Netflix remains one of the most influential platforms for entertainment and storytelling worldwide.",
-    "size": 150,
-    "reviews": 4800,
-    "ratingAvg": 4.6,
-    "downloads": 2200000,
-    "ratings": [
-      { "name": "1 star", "count": 70 },
-      { "name": "2 star", "count": 120 },
-      { "name": "3 star", "count": 380 },
-      { "name": "4 star", "count": 900 },
-      { "name": "5 star", "count": 3330 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1603791440384-56cd371ee9a7",
-    "title": "YouTube Music",
-    "companyName": "Google LLC",
-    "id": 11,
-    "description": "YouTube Music is a streaming service dedicated to music videos and audio tracks. It allows users to discover songs, create playlists, and explore recommendations based on listening habits. Subscribers can download songs for offline playback and enjoy an ad-free experience with premium plans. YouTube Music integrates with YouTube’s vast video database, allowing seamless transition between music videos and songs. It’s a popular choice for music lovers who enjoy personalized, dynamic playlists and high-quality streaming.",
-    "size": 80,
-    "reviews": 3300,
-    "ratingAvg": 4.6,
-    "downloads": 1600000,
-    "ratings": [
-      { "name": "1 star", "count": 40 },
-      { "name": "2 star", "count": 90 },
-      { "name": "3 star", "count": 250 },
-      { "name": "4 star", "count": 700 },
-      { "name": "5 star", "count": 2220 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1587825140708-6dba0a4eac3b",
-    "title": "Zoom",
-    "companyName": "Zoom Video Communications",
-    "id": 12,
-    "description": "Zoom is a video conferencing and online meeting app used for virtual communication, webinars, and collaboration. It supports HD video, screen sharing, chat, and breakout rooms for group discussions. Zoom is widely used in business, education, and remote work. It includes end-to-end encryption, calendar integration, and recording options. With its ease of use and scalability, Zoom has become an essential platform for remote meetings and online education worldwide.",
-    "size": 85,
-    "reviews": 4100,
-    "ratingAvg": 4.6,
-    "downloads": 1300000,
-    "ratings": [
-      { "name": "1 star", "count": 60 },
-      { "name": "2 star", "count": 100 },
-      { "name": "3 star", "count": 290 },
-      { "name": "4 star", "count": 800 },
-      { "name": "5 star", "count": 2850 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1555421689-491a97ff2040",
-    "title": "Microsoft Teams",
-    "companyName": "Microsoft Corporation",
-    "id": 13,
-    "description": "Microsoft Teams is a communication and collaboration platform that integrates chat, video meetings, file storage, and app integration. It is part of Microsoft 365 and is widely used by organizations and educational institutions. Teams offers real-time document collaboration with Office apps, calendar scheduling, and breakout rooms for discussions. It supports third-party app integrations, making it a powerful hub for teamwork, productivity, and digital collaboration.",
-    "size": 100,
-    "reviews": 3500,
-    "ratingAvg": 4.5,
-    "downloads": 1100000,
-    "ratings": [
-      { "name": "1 star", "count": 50 },
-      { "name": "2 star", "count": 100 },
-      { "name": "3 star", "count": 300 },
-      { "name": "4 star", "count": 900 },
-      { "name": "5 star", "count": 2150 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1584433144859-1fc3ab64a957",
-    "title": "Gmail",
-    "companyName": "Google LLC",
-    "id": 14,
-    "description": "Gmail is a widely used email service offering secure communication, smart categorization, and integration with Google Workspace. It features spam protection, customizable filters, and offline access. Gmail supports multi-device sync, smart compose suggestions, and scheduling. Businesses and individuals use Gmail for efficient email management and cloud integration with Drive, Calendar, and Meet. With robust security and AI-powered tools, Gmail remains one of the most trusted and user-friendly email platforms in the world.",
-    "size": 70,
-    "reviews": 5000,
-    "ratingAvg": 4.8,
-    "downloads": 2700000,
-    "ratings": [
-      { "name": "1 star", "count": 60 },
-      { "name": "2 star", "count": 90 },
-      { "name": "3 star", "count": 260 },
-      { "name": "4 star", "count": 800 },
-      { "name": "5 star", "count": 3790 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1581093588401-22d88b3b7a4c",
-    "title": "Google Meet",
-    "companyName": "Google LLC",
-    "id": 15,
-    "description": "Google Meet is a secure video conferencing tool integrated with Google Workspace. It allows users to host online meetings, webinars, and virtual classes. Features include screen sharing, live captions, background effects, and recording. Google Meet ensures data protection and supports up to hundreds of participants simultaneously. It’s widely used for business and education, providing seamless integration with Gmail and Calendar for easy scheduling.",
-    "size": 80,
-    "reviews": 3400,
-    "ratingAvg": 4.6,
-    "downloads": 1400000,
-    "ratings": [
-      { "name": "1 star", "count": 40 },
-      { "name": "2 star", "count": 70 },
-      { "name": "3 star", "count": 260 },
-      { "name": "4 star", "count": 900 },
-      { "name": "5 star", "count": 2130 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1590608897129-79da98d15990",
-    "title": "Pinterest",
-    "companyName": "Pinterest Inc.",
-    "id": 16,
-    "description": "Pinterest is a visual discovery platform that helps users find ideas and inspiration for projects, designs, and hobbies. Users can pin and organize images, videos, and links into themed boards. It’s widely used for lifestyle inspiration, home decor, fashion, and recipes. Pinterest also supports business accounts for brand promotion and advertising. Its AI-based recommendation engine tailors suggestions to user interests, making it a powerful visual search and discovery platform.",
-    "size": 60,
-    "reviews": 2900,
-    "ratingAvg": 4.6,
-    "downloads": 1200000,
-    "ratings": [
-      { "name": "1 star", "count": 50 },
-      { "name": "2 star", "count": 90 },
-      { "name": "3 star", "count": 250 },
-      { "name": "4 star", "count": 800 },
-      { "name": "5 star", "count": 1710 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1590608897129-79da98d15990",
-    "title": "Telegram",
-    "companyName": "Telegram FZ-LLC",
-    "id": 17,
-    "description": "Telegram is a cloud-based messaging app known for its speed, privacy, and security. It supports text, voice, and video messaging along with file sharing of large sizes. Telegram features channels, groups, bots, and custom themes. It provides end-to-end encryption in secret chats and multi-device synchronization. With its focus on data privacy, minimal ads, and developer-friendly API, Telegram is a favorite among users seeking an alternative to traditional messaging apps.",
-    "size": 75,
-    "reviews": 4000,
-    "ratingAvg": 4.7,
-    "downloads": 1900000,
-    "ratings": [
-      { "name": "1 star", "count": 40 },
-      { "name": "2 star", "count": 80 },
-      { "name": "3 star", "count": 250 },
-      { "name": "4 star", "count": 850 },
-      { "name": "5 star", "count": 2780 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1612831455543-3e29f3b02b9a",
-    "title": "Discord",
-    "companyName": "Discord Inc.",
-    "id": 18,
-    "description": "Discord is a communication platform for voice, video, and text, originally designed for gamers but now used by communities, students, and professionals. Users can create servers with multiple channels, share media, and host live streams. Discord offers screen sharing, roles, moderation tools, and integrations with other apps. Its strong community support and low-latency voice chat make it ideal for collaboration, streaming, and online community building.",
-    "size": 90,
-    "reviews": 3700,
-    "ratingAvg": 4.7,
-    "downloads": 1700000,
-    "ratings": [
-      { "name": "1 star", "count": 40 },
-      { "name": "2 star", "count": 100 },
-      { "name": "3 star", "count": 270 },
-      { "name": "4 star", "count": 800 },
-      { "name": "5 star", "count": 2490 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1519125323398-675f0ddb6308",
-    "title": "Reddit",
-    "companyName": "Reddit Inc.",
-    "id": 19,
-    "description": "Reddit is a community-based discussion platform where users share content, vote, and comment on posts organized into topic-based forums called subreddits. It covers everything from news and science to memes and hobbies. Users can join communities, follow interests, and participate in AMAs (Ask Me Anything) with celebrities and experts. Reddit’s voting system helps surface the most relevant and engaging content across millions of communities worldwide.",
-    "size": 80,
-    "reviews": 3300,
-    "ratingAvg": 4.5,
-    "downloads": 1600000,
-    "ratings": [
-      { "name": "1 star", "count": 50 },
-      { "name": "2 star", "count": 90 },
-      { "name": "3 star", "count": 270 },
-      { "name": "4 star", "count": 800 },
-      { "name": "5 star", "count": 2090 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1602751584552-09cdd8a274b3",
-    "title": "LinkedIn",
-    "companyName": "Microsoft Corporation",
-    "id": 20,
-    "description": "LinkedIn is a professional networking platform where users can connect with colleagues, showcase skills, and apply for jobs. It’s widely used for career development, recruiting, and business growth. Companies post job openings, while professionals share insights and achievements. LinkedIn Learning offers courses for skill enhancement. Its AI-driven job recommendations and professional communities make it an essential platform for professionals worldwide.",
-    "size": 85,
-    "reviews": 3100,
-    "ratingAvg": 4.6,
-    "downloads": 1700000,
-    "ratings": [
-      { "name": "1 star", "count": 40 },
-      { "name": "2 star", "count": 80 },
-      { "name": "3 star", "count": 250 },
-      { "name": "4 star", "count": 900 },
-      { "name": "5 star", "count": 1830 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3",
-    "title": "Dropbox",
-    "companyName": "Dropbox Inc.",
-    "id": 21,
-    "description": "Dropbox is a cloud storage and file-sharing platform that enables users to store, sync, and share files securely across devices. It supports collaboration through shared folders, automatic backups, and version history. Dropbox integrates with productivity tools like Slack, Zoom, and Microsoft Office. With encryption and smart sync, it’s used by individuals and organizations for reliable and efficient data management.",
-    "size": 95,
-    "reviews": 2800,
-    "ratingAvg": 4.5,
-    "downloads": 1100000,
-    "ratings": [
-      { "name": "1 star", "count": 30 },
-      { "name": "2 star", "count": 80 },
-      { "name": "3 star", "count": 240 },
-      { "name": "4 star", "count": 700 },
-      { "name": "5 star", "count": 1750 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1603791440384-56cd371ee9a7",
-    "title": "Google Drive",
-    "companyName": "Google LLC",
-    "id": 22,
-    "description": "Google Drive is a cloud storage service that lets users store files online and access them anywhere. It supports document collaboration, file sharing, and version history. Integrated with Google Workspace, users can edit Docs, Sheets, and Slides in real time. Drive also offers offline access and powerful search with AI capabilities, making file management seamless and secure.",
-    "size": 90,
-    "reviews": 4300,
-    "ratingAvg": 4.8,
-    "downloads": 2500000,
-    "ratings": [
-      { "name": "1 star", "count": 40 },
-      { "name": "2 star", "count": 70 },
-      { "name": "3 star", "count": 230 },
-      { "name": "4 star", "count": 900 },
-      { "name": "5 star", "count": 3060 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1601597111864-3a6f8e9a7b89",
-    "title": "Google Maps",
-    "companyName": "Google LLC",
-    "id": 23,
-    "description": "Google Maps is a navigation and mapping service offering real-time GPS directions, traffic updates, and satellite imagery. It helps users explore nearby businesses, restaurants, and landmarks. With features like Street View, offline maps, and route optimization, it’s a key tool for travelers and commuters. Businesses use it for listings and location-based marketing, making it one of the most widely used mapping apps globally.",
-    "size": 120,
-    "reviews": 4700,
-    "ratingAvg": 4.7,
-    "downloads": 2900000,
-    "ratings": [
-      { "name": "1 star", "count": 60 },
-      { "name": "2 star", "count": 100 },
-      { "name": "3 star", "count": 260 },
-      { "name": "4 star", "count": 900 },
-      { "name": "5 star", "count": 3380 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1604145559206-8de6187cd85b",
-    "title": "Google Photos",
-    "companyName": "Google LLC",
-    "id": 24,
-    "description": "Google Photos is a photo storage and sharing service that automatically backs up and organizes images and videos. It uses AI to categorize faces, locations, and objects, making searching effortless. Users can share albums, create collages, and use editing tools. It supports unlimited cloud storage (with conditions) and syncs across devices, ensuring memories are safe and easily accessible.",
-    "size": 95,
-    "reviews": 4200,
-    "ratingAvg": 4.8,
-    "downloads": 2700000,
-    "ratings": [
-      { "name": "1 star", "count": 50 },
-      { "name": "2 star", "count": 90 },
-      { "name": "3 star", "count": 250 },
-      { "name": "4 star", "count": 850 },
-      { "name": "5 star", "count": 2960 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1629909615671-b3e6823c7f0c",
-    "title": "Spotify Lite",
-    "companyName": "Spotify AB",
-    "id": 25,
-    "description": "Spotify Lite is a lightweight version of the Spotify app designed for users with limited storage and slower networks. It allows users to stream music, manage playlists, and discover artists while consuming less data. The app provides the same personalized experience as Spotify with faster performance and smaller size, making it ideal for low-end devices.",
-    "size": 15,
-    "reviews": 2400,
-    "ratingAvg": 4.5,
-    "downloads": 900000,
-    "ratings": [
-      { "name": "1 star", "count": 30 },
-      { "name": "2 star", "count": 70 },
-      { "name": "3 star", "count": 200 },
-      { "name": "4 star", "count": 600 },
-      { "name": "5 star", "count": 1500 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1611605698323-7a36ceeb8d3c",
-    "title": "CapCut",
-    "companyName": "Bytedance Pte. Ltd.",
-    "id": 26,
-    "description": "CapCut is a video editing app that provides creative tools for trimming, effects, transitions, and music synchronization. It supports HD exporting and AI-based auto captions. CapCut is widely used by TikTok and content creators for producing professional short videos. It also offers templates, filters, and sound effects for quick and stylish video creation.",
-    "size": 85,
-    "reviews": 3600,
-    "ratingAvg": 4.7,
-    "downloads": 1800000,
-    "ratings": [
-      { "name": "1 star", "count": 40 },
-      { "name": "2 star", "count": 90 },
-      { "name": "3 star", "count": 230 },
-      { "name": "4 star", "count": 700 },
-      { "name": "5 star", "count": 2540 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1619539460379-9b6a3a4a6d70",
-    "title": "Canva",
-    "companyName": "Canva Pty Ltd",
-    "id": 27,
-    "description": "Canva is a graphic design platform used for creating social media posts, presentations, posters, and videos. It offers drag-and-drop tools, templates, and AI-powered design suggestions. Users can collaborate in real time and export designs in multiple formats. With its user-friendly interface and free resources, Canva has become an essential design tool for professionals and beginners alike.",
-    "size": 75,
-    "reviews": 3900,
-    "ratingAvg": 4.8,
-    "downloads": 2000000,
-    "ratings": [
-      { "name": "1 star", "count": 50 },
-      { "name": "2 star", "count": 90 },
-      { "name": "3 star", "count": 250 },
-      { "name": "4 star", "count": 850 },
-      { "name": "5 star", "count": 2660 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1628811152350-5b90f4ce1a6c",
-    "title": "Duolingo",
-    "companyName": "Duolingo Inc.",
-    "id": 28,
-    "description": "Duolingo is a language learning app that offers interactive lessons through gamified exercises. It supports over 30 languages with reading, writing, speaking, and listening practice. The app tracks progress, offers daily challenges, and provides AI-based hints for improvement. Its fun, user-friendly design and short lessons make language learning accessible to everyone.",
-    "size": 60,
-    "reviews": 4100,
-    "ratingAvg": 4.7,
-    "downloads": 1600000,
-    "ratings": [
-      { "name": "1 star", "count": 40 },
-      { "name": "2 star", "count": 80 },
-      { "name": "3 star", "count": 220 },
-      { "name": "4 star", "count": 750 },
-      { "name": "5 star", "count": 3010 }
-    ]
-  }
+    {
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiXN9xSEe8unzPBEQOeAKXd9Q55efGHGB9BA&s",
+        "title": "Facebook",
+        "companyName": "Meta",
+        "id": 1,
+        "description": "Facebook is a social networking platform that connects people globally. Users can share posts, photos, and videos, comment on friends’ activities, create events, join groups, and follow pages of interest. It offers features like live streaming, marketplace for buying and selling, stories, and robust privacy settings. Businesses use Facebook for promotions, ads, and community engagement. The platform uses AI to personalize content feeds, suggest connections, and improve user experience. It is one of the most widely used apps for social interaction, communication, and digital networking.",
+        "size": 90,
+        "reviews": 3245,
+        "ratingAvg": 4.8,
+        "downloads": "1.5M",
+        "ratings": [
+            { "name": "1 star", "count": 60 },
+            { "name": "2 star", "count": 110 },
+            { "name": "3 star", "count": 300 },
+            { "name": "4 star", "count": 800 },
+            { "name": "5 star", "count": 1975 }
+        ]
+    },
+    {
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1200px-Instagram_logo_2022.svg.png",
+        "title": "Instagram",
+        "companyName": "Meta",
+        "id": 2,
+        "description": "Instagram is a photo and video sharing social network where users post stories, reels, and posts to connect with friends, celebrities, and brands. It offers AI-driven content discovery, interactive features such as polls, Q&A, live streaming, and editing tools for photos and videos. Users can shop directly, save posts, comment, and follow trends. Instagram also supports influencer collaborations, creative expression, and community engagement. Its algorithm personalizes feeds and provides suggestions to increase user engagement and discoverability, making it one of the most popular apps worldwide for sharing visual content.",
+        "size": 50,
+        "reviews": 4200,
+        "ratingAvg": 4.7,
+        "downloads": "1.8M",
+        "ratings": [
+            { "name": "1 star", "count": 45 },
+            { "name": "2 star", "count": 95 },
+            { "name": "3 star", "count": 300 },
+            { "name": "4 star", "count": 1200 },
+            { "name": "5 star", "count": 2360 }
+        ]
+    },
+    {
+        "image": "https://i.pinimg.com/736x/a4/89/a3/a489a3d8a37d8638613e4af1945ef50d.jpg",
+        "title": "PicsArt",
+        "companyName": "PicsArt",
+        "id": 3,
+        "description": "PicsArt is a creative photo and video editing app that allows users to make professional-looking edits easily. It offers AI-powered effects, filters, collage maker, drawing tools, background removal, stickers, text overlays, and templates. Users can share creations, participate in challenges, and explore a global community of artists. Cloud syncing allows seamless editing across devices. PicsArt is widely used by social media influencers, students, and hobbyists to enhance photos, design marketing visuals, and express creativity in engaging ways, making it a versatile and popular creative tool.",
+        "size": 35,
+        "reviews": 1980,
+        "ratingAvg": 4.5,
+        "downloads": "750K",
+        "ratings": [
+            { "name": "1 star", "count": 30 },
+            { "name": "2 star", "count": 80 },
+            { "name": "3 star", "count": 300 },
+            { "name": "4 star", "count": 700 },
+            { "name": "5 star", "count": 870 }
+        ]
+    },
+    {
+        "image": "https://play-lh.googleusercontent.com/KxeSAjPTKliCErbivNiXrd6cTwfbqUJcbSRPe_IBVK_YmwckfMRS1VIHz-5cgT09yMo",
+        "title": "Snapchat",
+        "companyName": "Snap Inc.",
+        "id": 4,
+        "description": "Snapchat is a multimedia messaging app where users can send photos, videos, and texts that disappear after being viewed. It offers AR filters, lenses, Bitmoji avatars, and creative tools for interactive storytelling. Snapchat features Stories, Discover for news and entertainment, and Snap Map to locate friends. Users can chat, share content, and participate in live challenges. The app focuses on privacy and ephemeral communication while also integrating gaming, music, and third-party apps. Snapchat is popular among young audiences for its fun, creative, and real-time social interactions.",
+        "size": 60,
+        "reviews": 2890,
+        "ratingAvg": 4.6,
+        "downloads": "920K",
+        "ratings": [
+            { "name": "1 star", "count": 40 },
+            { "name": "2 star", "count": 90 },
+            { "name": "3 star", "count": 220 },
+            { "name": "4 star", "count": 600 },
+            { "name": "5 star", "count": 1940 }
+        ]
+    },
+    {
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Logo_of_Twitter.svg/2491px-Logo_of_Twitter.svg.png",
+        "title": "Twitter",
+        "companyName": "X Corp.",
+        "id": 5,
+        "description": "Twitter is a social media platform for microblogging and real-time news updates. Users can post tweets, share images, videos, and links, follow accounts of interest, engage through likes, retweets, and comments. It also supports trending topics, hashtags, spaces for live audio conversations, and personalized content feeds. Businesses and influencers use Twitter for promotions, ads, and community engagement. The platform uses AI to personalize content feeds, suggest connections, and improve user experience. It is one of the most widely used apps for social interaction, communication, and digital networking.",
+        "size": 50,
+        "reviews": 2300,
+        "ratingAvg": 4.4,
+        "downloads": "610K",
+        "ratings": [
+            { "name": "1 star", "count": 30 },
+            { "name": "2 star", "count": 70 },
+            { "name": "3 star", "count": 300 },
+            { "name": "4 star", "count": 700 },
+            { "name": "5 star", "count": 1200 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+        "title": "WhatsApp",
+        "companyName": "Meta",
+        "id": 6,
+        "description": "WhatsApp is a widely used messaging application that allows users to send text messages, voice messages, images, videos, and documents securely. It supports group chats, voice and video calls, and end-to-end encryption to ensure privacy. WhatsApp Business offers tools for small enterprises to connect with customers efficiently. Users can share status updates, location, and make international calls without extra charges. It also integrates with other Meta apps and supports cloud backup for messages and media, making it an essential communication tool globally.",
+        "size": 50,
+        "reviews": 4200,
+        "ratingAvg": 4.7,
+        "downloads": "1.8M",
+        "ratings": [
+            { "name": "1 star", "count": 45 },
+            { "name": "2 star", "count": 95 },
+            { "name": "3 star", "count": 300 },
+            { "name": "4 star", "count": 1200 },
+            { "name": "5 star", "count": 2360 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+        "title": "TikTok",
+        "companyName": "ByteDance",
+        "id": 7,
+        "description": "TikTok is a short-video platform that allows users to create, share, and explore content ranging from comedy, music, dance, education, and more. It uses AI algorithms to recommend videos tailored to individual interests, providing a highly personalized feed. Users can collaborate, duet, and use effects, filters, and music clips. TikTok also hosts live streaming, challenges, and educational content. Businesses and creators leverage the platform for marketing, engagement, and audience growth. With global reach and creative tools, TikTok has become one of the leading social media platforms worldwide.",
+        "size": 55,
+        "reviews": 3600,
+        "ratingAvg": 4.6,
+        "downloads": "2M",
+        "ratings": [
+            { "name": "1 star", "count": 50 },
+            { "name": "2 star", "count": 100 },
+            { "name": "3 star", "count": 300 },
+            { "name": "4 star", "count": 800 },
+            { "name": "5 star", "count": 2350 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688",
+        "title": "Spotify",
+        "companyName": "Spotify AB",
+        "id": 8,
+        "description": "Spotify is a music streaming service that provides users with access to millions of songs, albums, and podcasts. It offers personalized playlists, daily mixes, AI-driven recommendations, offline downloads, and social sharing features. Users can create playlists, follow artists, and explore new music across genres. Spotify also offers podcasts, audiobooks, and live sessions, making it an all-in-one audio platform. Its freemium and premium models allow for uninterrupted listening and enhanced features. Spotify is widely used globally for music discovery, entertainment, and personal playlists, offering a seamless audio experience.",
+        "size": 65,
+        "reviews": 4200,
+        "ratingAvg": 4.7,
+        "downloads": "1.6M",
+        "ratings": [
+            { "name": "1 star", "count": 40 },
+            { "name": "2 star", "count": 80 },
+            { "name": "3 star", "count": 300 },
+            { "name": "4 star", "count": 1000 },
+            { "name": "5 star", "count": 2080 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1603791440384-56cd371ee9a7",
+        "title": "YouTube",
+        "companyName": "Google LLC",
+        "id": 9,
+        "description": "YouTube is the world’s largest video-sharing platform where users can upload, watch, comment on, and share videos. It supports content creators through monetization programs and offers tools like live streaming, Shorts, playlists, and community posts. YouTube’s recommendation system is powered by advanced AI, providing personalized video suggestions. Users can subscribe to channels, download videos for offline viewing, and enjoy premium ad-free experiences. It is a key platform for entertainment, education, news, and digital marketing globally.",
+        "size": 120,
+        "reviews": 5500,
+        "ratingAvg": 4.8,
+        "downloads": "3M",
+        "ratings": [
+            { "name": "1 star", "count": 80 },
+            { "name": "2 star", "count": 120 },
+            { "name": "3 star", "count": 400 },
+            { "name": "4 star", "count": 1000 },
+            { "name": "5 star", "count": 3900 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1590608897129-79da98d15990",
+        "title": "Netflix",
+        "companyName": "Netflix Inc.",
+        "id": 10,
+        "description": "Netflix is a leading video streaming platform offering movies, TV shows, documentaries, and original content. It provides personalized recommendations based on viewing history and supports multiple profiles per account. Users can download content for offline viewing and stream in HD or 4K. Netflix Originals such as Stranger Things and The Crown have gained global popularity. With AI-driven suggestions and parental control features, Netflix remains one of the most influential platforms for entertainment and storytelling worldwide.",
+        "size": 150,
+        "reviews": 4800,
+        "ratingAvg": 4.6,
+        "downloads": "2.2M",
+        "ratings": [
+            { "name": "1 star", "count": 70 },
+            { "name": "2 star", "count": 120 },
+            { "name": "3 star", "count": 380 },
+            { "name": "4 star", "count": 900 },
+            { "name": "5 star", "count": 3330 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1603791440384-56cd371ee9a7",
+        "title": "YouTube Music",
+        "companyName": "Google LLC",
+        "id": 11,
+        "description": "YouTube Music is a streaming service dedicated to music videos and audio tracks. It allows users to discover songs, create playlists, and explore recommendations based on listening habits. Subscribers can download songs for offline playback and enjoy an ad-free experience with premium plans. YouTube Music integrates with YouTube’s vast video database, allowing seamless transition between music videos and songs. It’s a popular choice for music lovers who enjoy personalized, dynamic playlists and high-quality streaming.",
+        "size": 80,
+        "reviews": 3300,
+        "ratingAvg": 4.6,
+        "downloads": "1.6M",
+        "ratings": [
+            { "name": "1 star", "count": 40 },
+            { "name": "2 star", "count": 90 },
+            { "name": "3 star", "count": 250 },
+            { "name": "4 star", "count": 700 },
+            { "name": "5 star", "count": 2220 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1587825140708-6dba0a4eac3b",
+        "title": "Zoom",
+        "companyName": "Zoom Video Communications",
+        "id": 12,
+        "description": "Zoom is a video conferencing and online meeting app used for virtual communication, webinars, and collaboration. It supports HD video, screen sharing, chat, and breakout rooms for group discussions. Zoom is widely used in business, education, and remote work. It includes end-to-end encryption, calendar integration, and recording options. With its ease of use and scalability, Zoom has become an essential platform for remote meetings and online education worldwide.",
+        "size": 85,
+        "reviews": 4100,
+        "ratingAvg": 4.6,
+        "downloads": "1.3M",
+        "ratings": [
+            { "name": "1 star", "count": 60 },
+            { "name": "2 star", "count": 100 },
+            { "name": "3 star", "count": 290 },
+            { "name": "4 star", "count": 800 },
+            { "name": "5 star", "count": 2850 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1555421689-491a97ff2040",
+        "title": "Microsoft Teams",
+        "companyName": "Microsoft Corporation",
+        "id": 13,
+        "description": "Microsoft Teams is a communication and collaboration platform that integrates chat, video meetings, file storage, and app integration. It is part of Microsoft 365 and is widely used by organizations and educational institutions. Teams offers real-time document collaboration with Office apps, calendar scheduling, and breakout rooms for discussions. It supports third-party app integrations, making it a powerful hub for teamwork, productivity, and digital collaboration.",
+        "size": 100,
+        "reviews": 3500,
+        "ratingAvg": 4.5,
+        "downloads": "1.1M",
+        "ratings": [
+            { "name": "1 star", "count": 50 },
+            { "name": "2 star", "count": 100 },
+            { "name": "3 star", "count": 300 },
+            { "name": "4 star", "count": 900 },
+            { "name": "5 star", "count": 2150 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1584433144859-1fc3ab64a957",
+        "title": "Gmail",
+        "companyName": "Google LLC",
+        "id": 14,
+        "description": "Gmail is a widely used email service offering secure communication, smart categorization, and integration with Google Workspace. It features spam protection, customizable filters, and offline access. Gmail supports multi-device sync, smart compose suggestions, and scheduling. Businesses and individuals use Gmail for efficient email management and cloud integration with Drive, Calendar, and Meet. With robust security and AI-powered tools, Gmail remains one of the most trusted and user-friendly email platforms in the world.",
+        "size": 70,
+        "reviews": 5000,
+        "ratingAvg": 4.8,
+        "downloads": "2.7M",
+        "ratings": [
+            { "name": "1 star", "count": 60 },
+            { "name": "2 star", "count": 90 },
+            { "name": "3 star", "count": 260 },
+            { "name": "4 star", "count": 800 },
+            { "name": "5 star", "count": 3790 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1581093588401-22d88b3b7a4c",
+        "title": "Google Meet",
+        "companyName": "Google LLC",
+        "id": 15,
+        "description": "Google Meet is a secure video conferencing tool integrated with Google Workspace. It allows users to host online meetings, webinars, and virtual classes. Features include screen sharing, live captions, background effects, and recording. Google Meet ensures data protection and supports up to hundreds of participants simultaneously. It’s widely used for business and education, providing seamless integration with Gmail and Calendar for easy scheduling.",
+        "size": 80,
+        "reviews": 3400,
+        "ratingAvg": 4.6,
+        "downloads": "1.4M",
+        "ratings": [
+            { "name": "1 star", "count": 40 },
+            { "name": "2 star", "count": 70 },
+            { "name": "3 star", "count": 260 },
+            { "name": "4 star", "count": 900 },
+            { "name": "5 star", "count": 2130 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1590608897129-79da98d15990",
+        "title": "Pinterest",
+        "companyName": "Pinterest Inc.",
+        "id": 16,
+        "description": "Pinterest is a visual discovery platform that helps users find ideas and inspiration for projects, designs, and hobbies. Users can pin and organize images, videos, and links into themed boards. It’s widely used for lifestyle inspiration, home decor, fashion, and recipes. Pinterest also supports business accounts for brand promotion and advertising. Its AI-based recommendation engine tailors suggestions to user interests, making it a powerful visual search and discovery platform.",
+        "size": 60,
+        "reviews": 2900,
+        "ratingAvg": 4.6,
+        "downloads": "1.2M",
+        "ratings": [
+            { "name": "1 star", "count": 50 },
+            { "name": "2 star", "count": 90 },
+            { "name": "3 star", "count": 250 },
+            { "name": "4 star", "count": 800 },
+            { "name": "5 star", "count": 1710 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1590608897129-79da98d15990",
+        "title": "Telegram",
+        "companyName": "Telegram FZ-LLC",
+        "id": 17,
+        "description": "Telegram is a cloud-based messaging app known for its speed, privacy, and security. It supports text, voice, and video messaging along with file sharing of large sizes. Telegram features channels, groups, bots, and custom themes. It provides end-to-end encryption in secret chats and multi-device synchronization. With its focus on data privacy, minimal ads, and developer-friendly API, Telegram is a favorite among users seeking an alternative to traditional messaging apps.",
+        "size": 75,
+        "reviews": 4000,
+        "ratingAvg": 4.7,
+        "downloads": "1.9M",
+        "ratings": [
+            { "name": "1 star", "count": 40 },
+            { "name": "2 star", "count": 80 },
+            { "name": "3 star", "count": 250 },
+            { "name": "4 star", "count": 850 },
+            { "name": "5 star", "count": 2780 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1612831455543-3e29f3b02b9a",
+        "title": "Discord",
+        "companyName": "Discord Inc.",
+        "id": 18,
+        "description": "Discord is a communication platform for voice, video, and text, originally designed for gamers but now used by communities, students, and professionals. Users can create servers with multiple channels, share media, and host live streams. Discord offers screen sharing, roles, moderation tools, and integrations with other apps. Its strong community support and low-latency voice chat make it ideal for collaboration, streaming, and online community building.",
+        "size": 90,
+        "reviews": 3700,
+        "ratingAvg": 4.7,
+        "downloads": "1.7M",
+        "ratings": [
+            { "name": "1 star", "count": 40 },
+            { "name": "2 star", "count": 100 },
+            { "name": "3 star", "count": 270 },
+            { "name": "4 star", "count": 800 },
+            { "name": "5 star", "count": 2490 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1519125323398-675f0ddb6308",
+        "title": "Reddit",
+        "companyName": "Reddit Inc.",
+        "id": 19,
+        "description": "Reddit is a community-based discussion platform where users share content, vote, and comment on posts organized into topic-based forums called subreddits. It covers everything from news and science to memes and hobbies. Users can join communities, follow interests, and participate in AMAs (Ask Me Anything) with celebrities and experts. Reddit’s voting system helps surface the most relevant and engaging content across millions of communities worldwide.",
+        "size": 80,
+        "reviews": 3300,
+        "ratingAvg": 4.5,
+        "downloads": "1.6M",
+        "ratings": [
+            { "name": "1 star", "count": 50 },
+            { "name": "2 star", "count": 90 },
+            { "name": "3 star", "count": 270 },
+            { "name": "4 star", "count": 800 },
+            { "name": "5 star", "count": 2090 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1602751584552-09cdd8a274b3",
+        "title": "LinkedIn",
+        "companyName": "Microsoft Corporation",
+        "id": 20,
+        "description": "LinkedIn is a professional networking platform where users can connect with colleagues, showcase skills, and apply for jobs. It’s widely used for career development, recruiting, and business growth. Companies post job openings, while professionals share insights and achievements. LinkedIn Learning offers courses for skill enhancement. Its AI-driven job recommendations and professional communities make it an essential platform for professionals worldwide.",
+        "size": 85,
+        "reviews": 3100,
+        "ratingAvg": 4.6,
+        "downloads": "1.7M",
+        "ratings": [
+            { "name": "1 star", "count": 40 },
+            { "name": "2 star", "count": 80 },
+            { "name": "3 star", "count": 250 },
+            { "name": "4 star", "count": 900 },
+            { "name": "5 star", "count": 1830 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3",
+        "title": "Dropbox",
+        "companyName": "Dropbox Inc.",
+        "id": 21,
+        "description": "Dropbox is a cloud storage and file-sharing platform that enables users to store, sync, and share files securely across devices. It supports collaboration through shared folders, automatic backups, and version history. Dropbox integrates with productivity tools like Slack, Zoom, and Microsoft Office. With encryption and smart sync, it’s used by individuals and organizations for reliable and efficient data management.",
+        "size": 95,
+        "reviews": 2800,
+        "ratingAvg": 4.5,
+        "downloads": "1.1M",
+        "ratings": [
+            { "name": "1 star", "count": 30 },
+            { "name": "2 star", "count": 80 },
+            { "name": "3 star", "count": 240 },
+            { "name": "4 star", "count": 700 },
+            { "name": "5 star", "count": 1750 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1603791440384-56cd371ee9a7",
+        "title": "Google Drive",
+        "companyName": "Google LLC",
+        "id": 22,
+        "description": "Google Drive is a cloud storage service that lets users store files online and access them anywhere. It supports document collaboration, file sharing, and version history. Integrated with Google Workspace, users can edit Docs, Sheets, and Slides in real time. Drive also offers offline access and powerful search with AI capabilities, making file management seamless and secure.",
+        "size": 90,
+        "reviews": 4300,
+        "ratingAvg": 4.8,
+        "downloads": "2.5M",
+        "ratings": [
+            { "name": "1 star", "count": 40 },
+            { "name": "2 star", "count": 70 },
+            { "name": "3 star", "count": 230 },
+            { "name": "4 star", "count": 900 },
+            { "name": "5 star", "count": 3060 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1601597111864-3a6f8e9a7b89",
+        "title": "Google Maps",
+        "companyName": "Google LLC",
+        "id": 23,
+        "description": "Google Maps is a navigation and mapping service offering real-time GPS directions, traffic updates, and satellite imagery. It helps users explore nearby businesses, restaurants, and landmarks. With features like Street View, offline maps, and route optimization, it’s a key tool for travelers and commuters. Businesses use it for listings and location-based marketing, making it one of the most widely used mapping apps globally.",
+        "size": 120,
+        "reviews": 4700,
+        "ratingAvg": 4.7,
+        "downloads": "2.9M",
+        "ratings": [
+            { "name": "1 star", "count": 60 },
+            { "name": "2 star", "count": 100 },
+            { "name": "3 star", "count": 260 },
+            { "name": "4 star", "count": 900 },
+            { "name": "5 star", "count": 3380 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1604145559206-8de6187cd85b",
+        "title": "Google Photos",
+        "companyName": "Google LLC",
+        "id": 24,
+        "description": "Google Photos is a photo storage and sharing service that automatically backs up and organizes images and videos. It uses AI to categorize faces, locations, and objects, making searching effortless. Users can share albums, create collages, and use editing tools. It supports unlimited cloud storage (with conditions) and syncs across devices, ensuring memories are safe and easily accessible.",
+        "size": 95,
+        "reviews": 4200,
+        "ratingAvg": 4.8,
+        "downloads": "2.7M",
+        "ratings": [
+            { "name": "1 star", "count": 50 },
+            { "name": "2 star", "count": 90 },
+            { "name": "3 star", "count": 250 },
+            { "name": "4 star", "count": 850 },
+            { "name": "5 star", "count": 2960 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1629909615671-b3e6823c7f0c",
+        "title": "Spotify Lite",
+        "companyName": "Spotify AB",
+        "id": 25,
+        "description": "Spotify Lite is a lightweight version of the Spotify app designed for users with limited storage and slower networks. It allows users to stream music, manage playlists, and discover artists while consuming less data. The app provides the same personalized experience as Spotify with faster performance and smaller size, making it ideal for low-end devices.",
+        "size": 15,
+        "reviews": 2400,
+        "ratingAvg": 4.5,
+        "downloads": "900K",
+        "ratings": [
+            { "name": "1 star", "count": 30 },
+            { "name": "2 star", "count": 70 },
+            { "name": "3 star", "count": 200 },
+            { "name": "4 star", "count": 600 },
+            { "name": "5 star", "count": 1500 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1611605698323-7a36ceeb8d3c",
+        "title": "CapCut",
+        "companyName": "Bytedance Pte. Ltd.",
+        "id": 26,
+        "description": "CapCut is a video editing app that provides creative tools for trimming, effects, transitions, and music synchronization. It supports HD exporting and AI-based auto captions. CapCut is widely used by TikTok and content creators for producing professional short videos. It also offers templates, filters, and sound effects for quick and stylish video creation.",
+        "size": 85,
+        "reviews": 3600,
+        "ratingAvg": 4.7,
+        "downloads": "1.8M",
+        "ratings": [
+            { "name": "1 star", "count": 40 },
+            { "name": "2 star", "count": 90 },
+            { "name": "3 star", "count": 230 },
+            { "name": "4 star", "count": 700 },
+            { "name": "5 star", "count": 2540 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1619539460379-9b6a3a4a6d70",
+        "title": "Canva",
+        "companyName": "Canva Pty Ltd",
+        "id": 27,
+        "description": "Canva is a graphic design platform used for creating social media posts, presentations, posters, and videos. It offers drag-and-drop tools, templates, and AI-powered design suggestions. Users can collaborate in real time and export designs in multiple formats. With its user-friendly interface and free resources, Canva has become an essential design tool for professionals and beginners alike.",
+        "size": 75,
+        "reviews": 3900,
+        "ratingAvg": 4.8,
+        "downloads": "2M",
+        "ratings": [
+            { "name": "1 star", "count": 50 },
+            { "name": "2 star", "count": 90 },
+            { "name": "3 star", "count": 250 },
+            { "name": "4 star", "count": 850 },
+            { "name": "5 star", "count": 2660 }
+        ]
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1628811152350-5b90f4ce1a6c",
+        "title": "Duolingo",
+        "companyName": "Duolingo Inc.",
+        "id": 28,
+        "description": "Duolingo is a language learning app that offers interactive lessons through gamified exercises. It supports over 30 languages with reading, writing, speaking, and listening practice. The app tracks progress, offers daily challenges, and provides AI-based hints for improvement. Its fun, user-friendly design and short lessons make language learning accessible to everyone.",
+        "size": 60,
+        "reviews": 4100,
+        "ratingAvg": 4.7,
+        "downloads": "1.6M",
+        "ratings": [
+            { "name": "1 star", "count": 40 },
+            { "name": "2 star", "count": 80 },
+            { "name": "3 star", "count": 220 },
+            { "name": "4 star", "count": 750 },
+            { "name": "5 star", "count": 3010 }
+        ]
+    }
 ]
