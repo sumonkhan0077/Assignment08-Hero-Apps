@@ -19,9 +19,14 @@ const Apps = () => {
     : products;
 
   useEffect(() => {
-       if (search === "") return;
-         setSearchLoading(true);
 
+          if (search === "") {
+            setSearchLoading(false);
+            return; 
+        }
+           
+        setSearchLoading(true);
+        
       const timeout = setTimeout(() => {
           setSearchLoading(false);
           }, 600); 
