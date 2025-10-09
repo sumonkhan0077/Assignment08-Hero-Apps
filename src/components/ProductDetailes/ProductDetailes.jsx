@@ -1,9 +1,82 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
+import { Link, useParams } from 'react-router';
+import useProducts from '../Hooks/useProducts';
+
 
 const ProductDetailes = () => {
+    
+    const [install, setInstall] = useState(false)
+
+    const {id} = useParams();
+    const { products , loading } = useProducts();
+
+    const product = products.find(p => p.id === Number(id));
+     
+    useEffect(() => {
+  if (!product) return; 
+  const savedApps = JSON.parse(localStorage.getItem('Install')) || [];
+  const isInstalled = savedApps.some(p => p.id === product.id);
+  setInstall(isInstalled);
+}, [product]);
+
+
+
+    if (loading) {
+        return <div>Loading...</div>; 
+    }
+    
+   const {title, companyName, image, downloads, ratingAvg, reviews, description, size} = product;
+
+  const handelInstallBtn = () => {
+    const previousData = JSON.parse(localStorage.getItem('Install')) || [];
+    const updateDataList = [...previousData, product];
+    localStorage.setItem('Install', JSON.stringify(updateDataList));
+    setInstall(true);
+  };
+
+    
     return (
-        <div>
-            <h3>this is detail </h3>
+        <div className='mt-12 max-w-[1280px]  mx-auto p-8'>
+            <header className='flex gap-8'>
+                <div><img className='w-80 h-80' src={image} alt={title} /></div>
+                <div>
+                    <h1 className='font-bold text-2xl mt-4'>{title}</h1>
+                    <p className='text-[#627382] mt-4'>
+                        Developed by <span className='text-[#632EE3]'>{companyName}</span>
+                    </p>
+                    <hr className='mt-4 text-[#4747473b] w-200' />
+                    <div className='flex gap-4 mt-8'>
+                        <div >
+                            <img className='h-6 w-6' src="../../../src/assets/icon-downloads.png" alt="Downloads" />
+                            <p className='mt-1 mb-1'>Downloads</p>
+                            <h1 className='font-bold text-2xl'>{downloads}</h1>
+                        </div>
+                        <div>
+                            <img className='h-6 w-6' src="../../../src/assets/icon-ratings.png" alt="Average Ratings" />
+                            <p className='mt-1 mb-1'>Average Ratings</p>
+                            <h1 className='font-bold text-2xl'>{ratingAvg}</h1>
+                        </div>
+                        <div>
+                            <img className='h-6 w-6' src="../../../src/assets/icon-review.png" alt="Total Reviews" />
+                            <p className='mt-1 mb-1'>Total Reviews</p>
+                            <h1 className='font-bold text-2xl'>{reviews}</h1>
+                        </div>
+                    </div>
+                    <div disabled={install} onClick={() =>{ setInstall(true); handelInstallBtn();} } className='mt-8 text-white btn bg-linear-to-br from-[#00D390] to-[#00d390bc]'>
+                        <Link> {install? "Installed" : `Install Now (${size} MB)`} </Link>
+                    </div>
+                </div>  
+            </header>
+            <hr className='mt-4 text-[#4747473b]' />
+            <div className='mt-4'>
+              <p>jfhhsd</p>
+            </div>
+            <hr className='mt-4 text-[#4747473b]' />
+            <div>
+                <h1 className='font-semibold text-2xl mt-4 mb-2'>Description</h1>
+                <p className='text-[#627382]'>{description}</p>
+            </div>
+
         </div>
     );
 };

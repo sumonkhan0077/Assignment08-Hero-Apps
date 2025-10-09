@@ -5,6 +5,7 @@ import Home from "../components/Home/Home";
 import ErrorPage from "../components/Errors/ErrorPage";
 import Apps from "../components/AllApps/Apps";
 import Installation from "../components/Installation/Installation";
+import ProductDetailes from "../components/ProductDetailes/ProductDetailes";
 
 const router = createBrowserRouter([
   {
@@ -23,7 +24,11 @@ const router = createBrowserRouter([
         {
             path:'/installation',
             Component: Installation
-        }
+        },
+       { 
+        path:'/product/:id',
+        element: <ProductDetailes/>
+      }
     ]
   }
 
