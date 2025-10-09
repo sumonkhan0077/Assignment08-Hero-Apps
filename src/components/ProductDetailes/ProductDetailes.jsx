@@ -65,7 +65,7 @@ const ProductDetailes = () => {
 
   return (
     <div className="mt-12 max-w-[1280px]  mx-auto p-8">
-      <header className="flex gap-8">
+      <header className="  md:flex gap-8">
         <div>
           <img className="w-80 h-80" src={image} alt={title} />
         </div>
@@ -74,7 +74,7 @@ const ProductDetailes = () => {
           <p className="text-[#627382] mt-4">
             Developed by <span className="text-[#632EE3]">{companyName}</span>
           </p>
-          <hr className="mt-4 text-[#4747473b] w-200" />
+          <hr className="mt-4 text-[#4747473b] w-50 md:w-200" />
           <div className="flex gap-4 mt-8">
             <div>
               <img
@@ -118,7 +118,7 @@ const ProductDetailes = () => {
       </header>
       <hr className="mt-4 text-[#4747473b]" />
       <div className="mt-4">
-        <p className="font-bold text-xl mb-3">Ratings</p>
+        <p className="font-bold text-xl mb-3">Ratings</p>        
         <BarChart width={1200} height={400} layout="vertical" data={product.ratings}>
          
           <XAxis  type="number" /> 

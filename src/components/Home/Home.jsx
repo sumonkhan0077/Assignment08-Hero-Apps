@@ -5,6 +5,7 @@ import useProducts from "../Hooks/useProducts";
 import Sppner from "../sppiner/Sppner";
 import Product from "../product/product";
 import { Link } from "react-router";
+import hero from "../../assets/hero.png";
 
 const Home = () => {
     
@@ -43,14 +44,14 @@ const Home = () => {
             </a>
           </div>
         </div>
-        <div className="mt-8 w-[800px]"> 
-            <img src="../../../src/assets/hero.png" alt="" />
+        <div className="mt-8 w-90 md:w-[800px]"> 
+            <img src={hero} alt="" />
         </div>
-        <div className=" text-white w-[1250px] h-[330px] bg-linear-to-br from-[#6918da] to-[#9F62F2] text-center flex flex-col items-center justify-center" >
+        <div className=" text-white w-[1250px]  bg-linear-to-br from-[#6918da] to-[#9F62F2] text-center flex flex-col items-center justify-center pt-16 pb-18" >
              <div>
                 <h1 className="font-bold text-3xl pb-9">Trusted by Millions, Built for You</h1>
              </div>
-             <div className="flex justify-center gap-16">
+             <div className=" md:flex justify-center  gap-16">
                 <div>
                    <p className="text-[#ffffffb3] mb-3">Total Downloads</p>
                    <h2 className="font-bold text-4xl mb-3">29.6M</h2>
@@ -80,7 +81,7 @@ const Home = () => {
                     loading? 
                     (<Sppner></Sppner>) : 
                     (
-                        <div className="grid grid-cols-4 gap-4">
+                        <div className="grid grid-cols-1  md:grid-cols-4 place-items-center gap-4">
                             {
                              homeProducts.map(product => (
                                  <Product key={product.id} product={product}></Product>
