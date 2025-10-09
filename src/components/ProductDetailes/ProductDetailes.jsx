@@ -10,6 +10,7 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
+import { toast } from "react-toastify";
 
 const ProductDetailes = () => {
   const [install, setInstall] = useState(false);
@@ -44,7 +45,7 @@ const ProductDetailes = () => {
   const handelInstallBtn = () => {
     const previousData = JSON.parse(localStorage.getItem("Install")) || [];
 
-    alert("ok kor sala");
+    toast("Installing the App");
 
     const updateDataList = [...previousData, product];
     localStorage.setItem("Install", JSON.stringify(updateDataList));

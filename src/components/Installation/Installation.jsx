@@ -1,6 +1,7 @@
 
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router";
+import { toast } from "react-toastify";
 
 const Installation = () => {
 
@@ -26,6 +27,7 @@ const Installation = () => {
  
   const handelAppRemove = id => {
     const savedApps = JSON.parse(localStorage.getItem("Install"));
+    toast("Uninstalling the App")
     let updataAppList = savedApps.filter(p => p.id !== id);
     setInstallApp(updataAppList)
     localStorage.setItem('Install' , JSON.stringify(updataAppList));
@@ -34,6 +36,7 @@ const Installation = () => {
 
   return (
     <div className="mt-12 max-w-[1280px]  mx-auto ">
+      
       <div className="text-center">
         <h2 className="font-bold text-3xl mb-4">Your Installed Apps</h2>
         <p className="text-[#627382]">
@@ -50,6 +53,12 @@ const Installation = () => {
           <option value='size-asc'>Low to High</option>
           <option value='size-dsc'>High to Low</option>
         </select>
+      </div>
+      
+       <div className="text-center m-8 font-bold text-4xl">  
+          {installApp.length === 0 && (
+             <p className="pb-22 pt-22 text-[#0091ff]">No Apps Installed yet.</p>
+          )}
       </div>
 
       <div>
