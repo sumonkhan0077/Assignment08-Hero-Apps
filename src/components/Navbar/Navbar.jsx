@@ -3,6 +3,7 @@ import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import React from "react";
 import { NavLink } from "react-router";
 import '../../index.css'
+import logo from "../../assets/logo.png";
 
 const Navbar = () => {
   return (
@@ -42,7 +43,7 @@ const Navbar = () => {
               </NavLink>
             </ul>
           </div>
-          <a className=" flex items-center gap-1 btn-ghost text-xl"> <img className="w-9 h-9" src="../../../src/assets/logo.png" alt="rtfgfdg" />HERO.IO</a>
+          <a className=" flex items-center gap-1 btn-ghost text-xl"> <img className="w-9 h-9" src={logo} alt="rtfgfdg" />HERO.IO</a>
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className=" ">

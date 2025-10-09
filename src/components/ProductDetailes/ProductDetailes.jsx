@@ -1,6 +1,10 @@
 import React, { useEffect, useState } from "react";
 import { Link, useParams } from "react-router";
 import useProducts from "../Hooks/useProducts";
+import icondown from "../../assets/icon-downloads.png";
+import iconratings from "../../assets/icon-ratings.png";
+import iconreview from "../../assets/icon-review.png";
+
 import {
   Bar,
   BarChart,
@@ -11,6 +15,7 @@ import {
   YAxis,
 } from "recharts";
 import { toast } from "react-toastify";
+import AppNotFound from "../AppNotFound/AppNotFound";
 
 const ProductDetailes = () => {
   const [install, setInstall] = useState(false);
@@ -30,7 +35,13 @@ const ProductDetailes = () => {
   if (loading) {
     return <div>Loading...</div>;
   }
-
+   if (!product) {
+    return (
+      <div className="mt-12 max-w-[1280px] mx-auto p-8 text-center">
+        <AppNotFound/>
+      </div>
+    );
+  }
   const {
     title,
     companyName,
@@ -68,7 +79,7 @@ const ProductDetailes = () => {
             <div>
               <img
                 className="h-6 w-6"
-                src="../../../src/assets/icon-downloads.png"
+                src={icondown}
                 alt="Downloads"
               />
               <p className="mt-1 mb-1">Downloads</p>
@@ -77,7 +88,7 @@ const ProductDetailes = () => {
             <div>
               <img
                 className="h-6 w-6"
-                src="../../../src/assets/icon-ratings.png"
+                src={iconratings}
                 alt="Average Ratings"
               />
               <p className="mt-1 mb-1">Average Ratings</p>
@@ -86,7 +97,7 @@ const ProductDetailes = () => {
             <div>
               <img
                 className="h-6 w-6"
-                src="../../../src/assets/icon-review.png"
+                src={iconreview}
                 alt="Total Reviews"
               />
               <p className="mt-1 mb-1">Total Reviews</p>

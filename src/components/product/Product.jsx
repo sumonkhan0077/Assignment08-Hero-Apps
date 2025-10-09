@@ -1,5 +1,7 @@
 import React from "react";
 import { Link } from "react-router";
+import icondown from "../../assets/icon-downloads.png";
+import iconratings from "../../assets/icon-ratings.png";
 
 const Product = ({ product }) => {
 //   console.log(product);
@@ -21,9 +23,9 @@ const Product = ({ product }) => {
           </h2>
 
           <div className="flex justify-between pb-3 ">
-            <div className="badge bg-[#F1F5E8] px-4 py-4 ml-3 text-[#00D390]"><img className="w-4 h-4" src="../../../src/assets/icon-downloads.png" alt="download" />{downloads}</div>
+            <div className="badge bg-[#F1F5E8] px-4 py-4 ml-3 text-[#00D390]"><img className="w-4 h-4" src={icondown}  alt="download" />{downloads}</div>
 
-            <div className="badge bg-[#FFF0E1] px-4 py-4 mr-3 text-[#FF8811]"><img className="w-4 h-4" src="../../../src/assets/icon-ratings.png" alt="ratings" />{ratingAvg}</div>
+            <div className="badge bg-[#FFF0E1] px-4 py-4 mr-3 text-[#FF8811]"><img className="w-4 h-4" src={iconratings} alt="ratings" />{ratingAvg}</div>
           </div>
         </div>
       </div>

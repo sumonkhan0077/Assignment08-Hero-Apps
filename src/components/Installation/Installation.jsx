@@ -2,6 +2,8 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router";
 import { toast } from "react-toastify";
+import icondown from "../../assets/icon-downloads.png";
+import iconratings from "../../assets/icon-ratings.png";
 
 const Installation = () => {
 
@@ -82,7 +84,7 @@ const Installation = () => {
                       {" "}
                       <img
                         className="w-4 h-4"
-                        src="../../../src/assets/icon-downloads.png"
+                        src={icondown}
                         alt="download"
                       />
                       {p.downloads}
@@ -90,7 +92,7 @@ const Installation = () => {
                     <p className="flex items-center gap-1 text-[#FF8811]">
                       <img
                         className="w-4 h-4"
-                        src="../../../src/assets/icon-ratings.png"
+                        src={iconratings}
                         alt="ratings"
                       />
                       {p.ratingAvg}

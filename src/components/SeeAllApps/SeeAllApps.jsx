@@ -1,5 +1,7 @@
 import React from "react";
 import { Link } from "react-router";
+import icondown from "../../assets/icon-downloads.png";
+import iconratings from "../../assets/icon-ratings.png";
 
 const SeeAllApps = ({ product }) => {
   // console.log(product)
@@ -23,7 +25,7 @@ const SeeAllApps = ({ product }) => {
               <div className="badge bg-[#F1F5E8] px-4 py-4 ml-3 text-[#00D390]">
                 <img
                   className="w-4 h-4"
-                  src="../../../src/assets/icon-downloads.png"
+                  src={icondown}
                   alt="download"
                 />
                 {downloads}
@@ -32,7 +34,7 @@ const SeeAllApps = ({ product }) => {
               <div className="badge bg-[#FFF0E1] px-4 py-4 mr-3 text-[#FF8811]">
                 <img
                   className="w-4 h-4"
-                  src="../../../src/assets/icon-ratings.png"
+                  src={iconratings}
                   alt="ratings"
                 />
                 {ratingAvg}

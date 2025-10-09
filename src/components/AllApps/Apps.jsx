@@ -75,7 +75,9 @@ const Apps = () => {
           {loading || searchLoading ? (
             <Sppner />
           ) : searchProducts.length === 0 ? (
-            <AppNotFound />
+            <div>
+              <h1 className="text-center font-bold text-8xl mt-25 mb-25 text-[#15b1ff92]">No App Found</h1>
+            </div>
           ) : (
             <div className="grid grid-cols-4 gap-4">
               {searchProducts.map((product) => (

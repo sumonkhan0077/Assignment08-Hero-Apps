@@ -1,11 +1,12 @@
 import React from "react";
+import logo from "../../assets/logo.png";
 
 const Footer = () => {
   return (
     <div className="max-w-[1280px]  mx-auto">
       <footer className="footer sm:footer-horizontal bg-neutral text-neutral-content items-center p-4">
         <aside className="grid-flow-col items-center">
-          <a className=" flex items-center gap-1 btn-ghost text-xl"> <img className="w-9 h-9" src="../../../src/assets/logo.png" alt="rtfgfdg" />HERO.IO</a>
+          <a className=" flex items-center gap-1 btn-ghost text-xl"> <img className="w-9 h-9" src={logo} alt="rtfgfdg" />HERO.IO</a>
         </aside>
        
         <nav className="grid-flow-col gap-4 md:place-self-center md:justify-self-end">
