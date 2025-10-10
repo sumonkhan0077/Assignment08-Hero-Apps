@@ -46,7 +46,7 @@ const Installation = () => {
         </p>
       </div>
 
-      <div className="flex justify-between p-6">
+      <div className="flex justify-between ml-22 mr-22 p-6">
         <h1 className="font-bold text-3xl"> {installApp.length} Apps Found </h1>
         <select value={sortOrder} onChange={e => setSortOrder(e.target.value)} class="select">
           <option value='none' selected>
@@ -65,18 +65,18 @@ const Installation = () => {
 
       <div>
         {sortedItem().map((p) => (
-          <main key={p.id} className="bg-gray-200 shadow-sm m-6 p-2 rounded-xl">
+          <main key={p.id} className="bg-gray-200 shadow-sm ml-30 mr-30 mb-6 p-2 rounded-xl">
             <div className="flex justify-between items-center p-2">
               <div className="flex justify-between gap-4 items-center">
                 <div>
                   <img
-                    className="rounded-xl w-30 h-30"
+                    className="rounded-xl w-18 h-18"
                     src={p.image}
                     alt=""
                   />
                 </div>
                 <div>
-                  <h2 className="font-medium text-2xl  ">
+                  <h2 className="font-medium text-xl  ">
                     {p.title}
                   </h2>
                   <div className="flex gap-4 mt-2 ">
